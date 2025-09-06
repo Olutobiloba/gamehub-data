@@ -1,0 +1,109 @@
+{
+  "categories": [
+    {
+      "name": "Action",
+      "games": [
+        {
+          "title": "Clumsy Bird",
+          "url": "https://ellisonleao.github.io/clumsy-bird/",
+          "thumbnail": "https://raw.githubusercontent.com/ellisonleao/clumsy-bird/master/assets/img/logo.png"
+        },
+        {
+          "title": "HexGL (Futuristic Racing)",
+          "url": "http://hexgl.bkcore.com/play/",
+          "thumbnail": "https://raw.githubusercontent.com/BKcore/HexGL/master/screenshots/hexgl.png"
+        },
+        {
+          "title": "Z-Type (Typing Shooter)",
+          "url": "https://zty.pe/",
+          "thumbnail": "https://zty.pe/img/ogimg.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Racing",
+      "games": [
+        {
+          "title": "Racer",
+          "url": "http://hakim.se/experiments/html5/racer/",
+          "thumbnail": "https://hakim.se/experiments/html5/racer/thumb.png"
+        },
+        {
+          "title": "Space Driving",
+          "url": "https://codeincomplete.com/games/racer/v4-final/",
+          "thumbnail": "https://codeincomplete.com/games/racer/screenshot.png"
+        }
+      ]
+    },
+    {
+      "name": "Puzzle",
+      "games": [
+        {
+          "title": "2048",
+          "url": "https://play2048.co/",
+          "thumbnail": "https://play2048.co/meta/og_image.png"
+        },
+        {
+          "title": "Sudoku JS",
+          "url": "https://sudoku-js.vercel.app/",
+          "thumbnail": "https://sudoku-js.vercel.app/icon.png"
+        },
+        {
+          "title": "Minesweeper",
+          "url": "https://minesweeper.online/",
+          "thumbnail": "https://minesweeper.online/img/minesweeper.png"
+        }
+      ]
+    },
+    {
+      "name": "Multiplayer",
+      "games": [
+        {
+          "title": "Agar.io Clone",
+          "url": "https://agar.io/",
+          "thumbnail": "https://agar.io/img/og.jpg"
+        },
+        {
+          "title": "Slither.io",
+          "url": "https://slither.io/",
+          "thumbnail": "https://slither.io/s/fbthumb.png"
+        }
+      ]
+    },
+    {
+      "name": "Arcade",
+      "games": [
+        {
+          "title": "Breakout",
+          "url": "https://city41.github.io/breakouts/",
+          "thumbnail": "https://city41.github.io/breakouts/screenshot.png"
+        },
+        {
+          "title": "Pacman Canvas",
+          "url": "https://pacman.platzh1rsch.ch/",
+          "thumbnail": "https://pacman.platzh1rsch.ch/img/pacman.png"
+        },
+        {
+          "title": "Tetris JS",
+          "url": "https://tetris.com/play-tetris",
+          "thumbnail": "https://tetris.com/images/meta/tetris.png"
+        }
+      ]
+    },
+    {
+      "name": "Strategy",
+      "games": [
+        {
+          "title": "Chessboard.js",
+          "url": "https://chessboardjs.com/",
+          "thumbnail": "https://chessboardjs.com/img/chess.png"
+        },
+        {
+          "title": "Tower Defense",
+          "url": "https://iondrimba.github.io/js-tower-defense/",
+          "thumbnail": "https://iondrimba.github.io/js-tower-defense/preview.png"
+        }
+      ]
+    }
+  ]
+}
